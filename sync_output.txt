@@ -1,0 +1,6 @@
+[sync-h3-skills] source: MiniMax-AI/MiniMax-H3@main  dest: /home/runner/work/comfyui-alex-node-minimax-local/comfyui-alex-node-minimax-local/resources/h3_skills
+[sync-h3-skills] upstream commit: 199b7d0e1fd9
+[sync-h3-skills] upstream files: 36 | local: 36
+[sync-h3-skills] 旧版已备份到: /home/runner/work/comfyui-alex-node-minimax-local/comfyui-alex-node-minimax-local/resources/.h3_skills_backup_20261201_170605
+[sync-h3-skills] ✅ 同步完成：0 个文件，9 个技能目录
+[sync-h3-skills] ⚠️ 新增/删除技能需重启 ComfyUI 才会进入下拉与路由目录；仅正文变化则下次运行即生效。
